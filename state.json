@@ -134,15 +134,6 @@
    "sl": 196.09618113286587,
    "tp": 220.6476377342683
   },
-  "NEARUSDT|4h|1795564800000": {
-   "sym": "NEARUSDT",
-   "tf": "4h",
-   "side": "buy",
-   "t": 1795564800000,
-   "entry": 2.861,
-   "sl": 2.690038181815148,
-   "tp": 3.202923636369704
-  },
   "MANTRAUSDT|1h|1795712400000": {
    "sym": "MANTRAUSDT",
    "tf": "1h",
@@ -160,24 +151,6 @@
    "entry": 0.0024,
    "sl": 0.001935934680839514,
    "tp": 0.003328130638320972
-  },
-  "NEARUSDT|4h|1795896000000": {
-   "sym": "NEARUSDT",
-   "tf": "4h",
-   "side": "buy",
-   "t": 1795896000000,
-   "entry": 2.97,
-   "sl": 2.8372256255613277,
-   "tp": 3.2355487488773456
-  },
-  "HYPEUSDT|4h|1795953600000": {
-   "sym": "HYPEUSDT",
-   "tf": "4h",
-   "side": "buy",
-   "t": 1795953600000,
-   "entry": 64.92,
-   "sl": 62.26550205454901,
-   "tp": 70.22899589090198
   },
   "ZECUSDT|1h|1796076000000": {
    "sym": "ZECUSDT",
@@ -216,7 +189,7 @@
   "XRPUSDT|1h": "1795971600000|sell|early",
   "SUIUSDT|1h": "1795971600000|sell|early",
   "NEARUSDT|4h": "1795924800000|buy|early",
-  "XRPUSDT|4h": "1795953600000|buy|confirm",
+  "XRPUSDT|4h": "1796112000000|sell|early",
   "SUIUSDT|4h": "1795953600000|buy|confirm",
   "ENAUSDT|4h": "1795694400000|sell|early",
   "WLDUSDT|4h": "1792368000000|buy|confirm",
@@ -264,7 +237,7 @@
   "SPCXBUSDT|1h": "1795107600000|buy|early",
   "SOXLBUSDT|1h": "1795212000000|buy|early",
   "UUSDT|1h": "1795741200000|sell|early",
-  "UNIUSDT|4h": "1794916800000|sell|early",
+  "UNIUSDT|4h": "1796112000000|sell|early",
   "RLUSDUSDT|4h": "1795507200000|buy|confirm",
   "TRXUSDT|1h": "1795615200000|buy|early",
   "XAUTUSDT|1h": "1792969200000|sell|confirm",
