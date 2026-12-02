@@ -113,7 +113,8 @@
   "LTCUSDT|4h": 1795867200000,
   "OPUSDT|4h": 1795896000000,
   "PORTALUSDT|1h": 1795939200000,
-  "KORUBUSDT|4h": 1795982400000
+  "KORUBUSDT|4h": 1795982400000,
+  "VANAUSDT|4h": 1796184000000
  },
  "open": {
   "MAGICUSDT|4h|1791691200000": {
@@ -151,15 +152,6 @@
    "entry": 0.0024,
    "sl": 0.001935934680839514,
    "tp": 0.003328130638320972
-  },
-  "ZECUSDT|1h|1796076000000": {
-   "sym": "ZECUSDT",
-   "tf": "1h",
-   "side": "buy",
-   "t": 1796076000000,
-   "entry": 823.54,
-   "sl": 792.2861877457601,
-   "tp": 886.0476245084795
   },
   "SOLUSDT|1h|1796076000000": {
    "sym": "SOLUSDT",
@@ -231,7 +223,7 @@
   "SOXLBUSDT|4h": "1795838400000|sell|confirm",
   "PEPEUSDT|4h": "1795924800000|buy|early",
   "SOLUSDT|4h": "1795924800000|buy|early",
-  "SNDKBUSDT|1h": "1794963600000|sell|early",
+  "SNDKBUSDT|1h": "1796205600000|buy|early",
   "BTCUSDT|4h": "1795953600000|buy|confirm",
   "ETHUSDT|4h": "1795896000000|buy|early",
   "SPCXBUSDT|1h": "1795107600000|buy|early",
