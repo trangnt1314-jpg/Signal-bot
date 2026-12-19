@@ -101,7 +101,7 @@
   "ASTERUSDT|1h": 1794963600000,
   "BREVUSDT|4h": 1794974400000,
   "MMTUSDT|1h": 1797660000000,
-  "MMTUSDT|4h": 1797624000000,
+  "MMTUSDT|4h": 1797667200000,
   "ACEUSDT|1h": 1795399200000,
   "PROMUSDT|4h": 1795420800000,
   "SOXSBUSDT|1h": 1797548400000,
@@ -196,23 +196,14 @@
    "sl": 1436.5471891793163,
    "tp": 1618.5656216413672
   },
-  "MMTUSDT|1h|1797638400000": {
+  "MMTUSDT|4h|1797667200000": {
    "sym": "MMTUSDT",
-   "tf": "1h",
+   "tf": "4h",
    "side": "buy",
-   "t": 1797638400000,
-   "entry": 0.1538,
-   "sl": 0.1387322340243041,
-   "tp": 0.18393553195139178
-  },
-  "MMTUSDT|1h|1797660000000": {
-   "sym": "MMTUSDT",
-   "tf": "1h",
-   "side": "buy",
-   "t": 1797660000000,
-   "entry": 0.1673,
-   "sl": 0.15247930386130265,
-   "tp": 0.1969413922773947
+   "t": 1797667200000,
+   "entry": 0.1869,
+   "sl": 0.16663337413059065,
+   "tp": 0.2274332517388187
   }
  },
  "kdj": {
@@ -262,9 +253,9 @@
   "DOGEUSDT|1h": "1797570000000|buy|early",
   "DOGEUSDT|4h": "1797523200000|sell|early",
   "PUMPUSDT|4h": "1792353600000|buy|early",
-  "BNBUSDT|4h": "1797537600000|sell|early",
+  "BNBUSDT|4h": "1797667200000|sell|early",
   "SOXLBUSDT|4h": "1797552000000|sell|confirm",
-  "PEPEUSDT|4h": "1797537600000|sell|confirm",
+  "PEPEUSDT|4h": "1797667200000|sell|early",
   "SOLUSDT|4h": "1797508800000|sell|early",
   "SNDKBUSDT|1h": "1796205600000|buy|early",
   "BTCUSDT|4h": "1797537600000|sell|early",
@@ -273,11 +264,11 @@
   "SOXLBUSDT|1h": "1796929200000|buy|early",
   "UUSDT|1h": "1797548400000|sell|early",
   "UNIUSDT|4h": "1796673600000|sell|confirm",
-  "RLUSDUSDT|4h": "1796961600000|sell|early",
+  "RLUSDUSDT|4h": "1797667200000|buy|early",
   "TRXUSDT|1h": "1797595200000|sell|early",
   "XAUTUSDT|1h": "1792969200000|sell|confirm",
   "PARTIUSDT|1h": "1793304000000|sell|early",
-  "UUSDT|4h": "1796860800000|buy|early",
+  "UUSDT|4h": "1797667200000|buy|early",
   "GOOGLBUSDT|4h": "1793318400000|buy|early",
   "INTCBUSDT|4h": "1794412800000|sell|early",
   "LINKUSDT|1h": "1793563200000|buy|early",
