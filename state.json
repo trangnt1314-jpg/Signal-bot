@@ -17,7 +17,7 @@
   "BTCUSDT|4h": 1797854400000,
   "FILUSDT|1h": 1791756000000,
   "XRPUSDT|1h": 1797710400000,
-  "BNBUSDT|1h": 1797519600000,
+  "BNBUSDT|1h": 1797890400000,
   "ENAUSDT|1h": 1797721200000,
   "BNBUSDT|4h": 1797638400000,
   "SUSDT|4h": 1791892800000,
@@ -180,15 +180,6 @@
    "entry": 1497.22,
    "sl": 1436.5471891793163,
    "tp": 1618.5656216413672
-  },
-  "TRXUSDT|4h|1797854400000": {
-   "sym": "TRXUSDT",
-   "tf": "4h",
-   "side": "buy",
-   "t": 1797854400000,
-   "entry": 0.2802,
-   "sl": 0.27754486109352033,
-   "tp": 0.28551027781295935
   }
  },
  "kdj": {
@@ -199,8 +190,8 @@
   "QNTUSDT|1h": "1791669600000|buy|early",
   "XRPUSDT|1h": "1795971600000|sell|early",
   "SUIUSDT|1h": "1795971600000|sell|early",
-  "NEARUSDT|4h": "1797436800000|buy|early",
-  "XRPUSDT|4h": "1797681600000|sell|early",
+  "NEARUSDT|4h": "1797868800000|buy|early",
+  "XRPUSDT|4h": "1797868800000|buy|early",
   "SUIUSDT|4h": "1795953600000|buy|confirm",
   "ENAUSDT|4h": "1797595200000|sell|confirm",
   "WLDUSDT|4h": "1797523200000|sell|early",
@@ -241,7 +232,7 @@
   "BNBUSDT|4h": "1797696000000|sell|early",
   "SOXLBUSDT|4h": "1797552000000|sell|confirm",
   "PEPEUSDT|4h": "1797667200000|sell|early",
-  "SOLUSDT|4h": "1797681600000|sell|early",
+  "SOLUSDT|4h": "1797868800000|buy|early",
   "SNDKBUSDT|1h": "1796205600000|buy|early",
   "BTCUSDT|4h": "1797854400000|buy|early",
   "ETHUSDT|4h": "1797537600000|sell|early",
